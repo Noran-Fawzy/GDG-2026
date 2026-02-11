@@ -1,0 +1,11 @@
+footer a {
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    text-decoration: underline !important;
+}
+
+footer .fs-5 a:hover {
+    display: inline-block;
+}

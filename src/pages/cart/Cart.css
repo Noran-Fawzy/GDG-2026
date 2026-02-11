@@ -1,0 +1,11 @@
+.card {
+    border-radius: 12px !important;
+}
+
+.list-group-item {
+    font-size: 0.95rem;
+}
+
+.btn-dark:hover {
+    background-color: #1e293b !important;
+}
