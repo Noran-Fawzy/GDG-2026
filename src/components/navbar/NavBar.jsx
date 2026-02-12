@@ -68,7 +68,7 @@ const Navbar = () => {
               >
                 <i className="bi bi-cart"></i>
               </Link>
-
+              
             <FaShoppingCart className="me-3" />
 
               <Link to="/Login" className="btn btn-outline-dark me-2">

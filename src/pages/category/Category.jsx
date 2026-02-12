@@ -1,5 +1,8 @@
 import React, { useState } from "react";
 import { FaStar, FaChevronDown } from "react-icons/fa";
+import { FaArrowRight } from "react-icons/fa";
+import { Link } from "react-router-dom"; 
+
 
 const Category = ({ addToCart }) => {
   const apiData = {
@@ -335,6 +338,30 @@ const Category = ({ addToCart }) => {
               ))}
             </ul>
           </nav>
+
+          <Link to="/cart" style={{ textDecoration: "none" }}>
+            <button
+              className="btn text-white px-4 py-3 d-flex align-items-center gap-3 border-0 rounded-2"
+              style={{
+                backgroundColor: "#0f202a",
+                fontSize: "1rem",
+                fontWeight: "500",
+              }}
+            >
+              Checkout Courses
+              <div
+                className="d-flex align-items-center justify-content-center rounded-circle"
+                style={{
+                  width: "24px",
+                  height: "24px",
+                  backgroundColor: "#0F172A",
+                  color: "#FFFFFF",
+                }}
+              >
+                <FaArrowRight size={12} color="#FFFFFF" />
+              </div>
+            </button>
+          </Link>
 
           {/* Popular Mentors */}
           <section className="py-5">
